@@ -1,0 +1,19 @@
+// class Solution {
+// public:
+//     vector<int> findDuplicates(vector<int>& nums) {
+//         sort(nums.begin(),nums.end());
+//         vector<int>ans;
+//         int prev=nums[0];
+//         for(int i=1;i<nums.size();i++){
+//             if(prev==nums[i]){
+//                 ans.push_back(prev);
+//                 while(i<nums.size() && prev==nums[i]){
+//                     i++;
+//                 }
+//             }
+//             if(i==nums.size()) return ans;
+//             prev=nums[i];
+//         }
+//         return ans;
+//     }
+// };
