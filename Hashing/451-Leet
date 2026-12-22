@@ -1,0 +1,27 @@
+// class Solution {
+// public:
+//     string frequencySort(string s) {
+//         priority_queue<pair<int,char>>pq;
+//         unordered_map<char,int>m;
+//         for(int i=0;i<s.size();i++){
+//             if(m.find(s[i])!=m.end()){
+//                 m[s[i]]+=1;
+//             }else{
+//                 m[s[i]]=1;
+//             }
+//         }
+//         for(auto e:m){
+//             pq.push({e.second,e.first});
+//         }
+
+//         string ans="";
+//         while(!pq.empty()){
+//             auto p=pq.top();
+//             for(int i=0;i<p.first;i++){
+//                 ans+=p.second;
+//             }
+//             pq.pop();
+//         }
+//         return ans;  
+//     }
+// };
