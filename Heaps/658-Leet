@@ -1,0 +1,25 @@
+// class Solution {
+// public:
+//     vector<int> findClosestElements(vector<int>& arr, int k, int x) {
+//         int l = 0;
+//         int r = arr.size()-k;
+
+//         while(l<r){
+//             int mid = l+(r-l)/2;
+
+//             if(x-arr[mid]>arr[mid+k]-x){ // If the starting index we chose is not closer than the element just outside the window, we move towards right
+//                     l = mid+1;
+//             }
+//             else{
+//                 r = mid;
+//             }
+//         }
+
+//         vector<int> res;
+//         for(int i = l ; i<l+k ; i++){
+//             res.push_back(arr[i]);
+//         }
+
+//         return res;
+//     }
+// };
